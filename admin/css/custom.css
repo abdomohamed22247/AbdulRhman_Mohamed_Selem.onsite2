@@ -1,0 +1,102 @@
+/* Custom admin stylesheet - controls primary color, background, text, and link colors */
+:root {
+  --admin-primary: #0d6efd; /* default Bootstrap primary (blue) */
+  --admin-bg: #f8f9fa; /* light background */
+  --admin-text: #212529; /* default body text */
+  --admin-navbar-bg: #343a40; /* dark navbar */
+  /* Button color: change this to set the button color */
+  --admin-btn-bg: #198754; /* default changed to green (bootstrap-success) */
+  --admin-btn-hover: #146c43; /* hover for buttons */
+  --admin-link: #0d6efd;
+  --admin-link-hover: #0b5ed7;
+}
+
+/* Page background and text */
+body.bg-light {
+  background-color: var(--admin-bg) !important;
+  color: var(--admin-text);
+}
+
+/* Navbar overrides */
+.navbar-dark.bg-dark,
+.navbar.bg-dark {
+  background-color: var(--admin-navbar-bg) !important;
+}
+
+.navbar .navbar-brand,
+.navbar .text-white,
+.navbar a {
+  color: #fff !important;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-outline-primary {
+  background-color: var(--admin-btn-bg) !important;
+  border-color: var(--admin-btn-bg) !important;
+  color: #fff !important;
+}
+
+.btn-outline-light {
+  color: #fff !important;
+  border-color: rgba(255,255,255,0.5) !important;
+}
+
+/* Links */
+a {
+  color: var(--admin-link);
+}
+
+a:hover {
+  color: var(--admin-link-hover);
+}
+
+/* Button hover/focus states */
+.btn-primary:hover,
+.btn-primary:focus,
+.btn-primary:active {
+  background-color: var(--admin-btn-hover) !important;
+  border-color: var(--admin-btn-hover) !important;
+  color: #fff !important;
+}
+
+/* Small helpers */
+.sidebar {
+  background-color: #000; /* black sidebar background */
+  color: #f8f9fa; /* light text for contrast */
+}
+
+/* In case Bootstrap's .bg-white uses !important, ensure sidebar remains black */
+.sidebar.bg-white,
+.bg-white.sidebar {
+  background-color: #000 !important;
+}
+
+/* Sidebar headings */
+.sidebar .sidebar-heading {
+  color: #fff !important; /* force pure white headings */
+}
+
+/* Sidebar navigation links */
+.sidebar .nav-link {
+  color: #fff !important; /* pure white links */
+}
+
+.sidebar .nav-link.active,
+.sidebar .nav-link:hover {
+  color: #fff !important;
+  background-color: rgba(255,255,255,0.03) !important; /* subtle hover/active bg */
+}
+
+/* Icons inside sidebar (Bootstrap icons) */
+.sidebar .bi {
+  color: #fff !important; /* white icons */
+}
+
+/* Ensure muted or text-muted inside sidebar are white */
+.sidebar .text-muted,
+.sidebar .muted {
+  color: #fff !important;
+}
+
+/* Utility: if you want to switch theme to green, change the variables above. */

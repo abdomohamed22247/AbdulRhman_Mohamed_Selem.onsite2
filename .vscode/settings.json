@@ -1,0 +1,5 @@
+{
+  "editor.cursorSmoothCaretAnimation": "on",
+  "workbench.list.smoothScrolling": false,
+  "terminal.integrated.smoothScrolling": false
+}
